@@ -42,18 +42,18 @@ Total: **9,013** lines of code across **39** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 885 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 2 · **Commits**: 1396
+- **Releases**: 60 · **Merged PRs**: 889 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 2 · **Commits**: 1400
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 40 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-01 | 0 | 57 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-01 | 0 | 82 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-03 | 0 | 100 | 0 | 0 | 1 | 0 |
-| 360d | 2025-12-05 | 1 | 198 | 0 | 1 | 1 | 0 |
-| last720d | 2024-12-10 | 7 | 406 | 0 | 9 | 2 | 507 |
+| 30d | 2026-11-01 | 0 | 44 | 0 | 0 | 1 | 41 |
+| last60d | 2026-10-02 | 0 | 60 | 0 | 0 | 1 | 61 |
+| 90d | 2026-09-02 | 0 | 85 | 0 | 0 | 1 | 82 |
+| last180d | 2026-06-04 | 0 | 98 | 0 | 0 | 1 | 107 |
+| 360d | 2025-12-06 | 1 | 202 | 0 | 1 | 1 | 215 |
+| last720d | 2024-12-11 | 7 | 410 | 0 | 9 | 2 | 511 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for qrtool lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:29:39Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:11:04Z._
