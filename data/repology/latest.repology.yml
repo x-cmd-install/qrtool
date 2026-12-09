@@ -1,10 +1,21 @@
+- repo: wikidata
+  srcname: Q130252332
+  visiblename: qrtool
+  version: 0.13.2
+  origversion: null
+  status: newest
+  summary: utility for encoding and decoding QR code
+  licenses:
+    - Apache License 2.0
+    - Creative Commons Attribution 4.0 International
+    - MIT License
 - repo: arch
   subrepo: extra
   srcname: qrtool
   binname: qrtool
   visiblename: qrtool
   version: 0.13.2
-  origversion: 0.13.2-1
+  origversion: 0.13.2-2
   status: newest
   summary: An utility for encoding or decoding QR code
   licenses:
@@ -73,7 +84,7 @@
   binname: qrtool
   visiblename: qrtool
   version: 0.13.2
-  origversion: 0.13.2-1
+  origversion: 0.13.2-2
   status: newest
   summary: An utility for encoding or decoding QR code
   licenses:
@@ -213,14 +224,3 @@
   summary: A command-line utility for encoding and decoding QR codes
   maintainers:
     - examosa@fastmail.com
-- repo: wikidata
-  srcname: Q130252332
-  visiblename: qrtool
-  version: 0.13.2
-  origversion: null
-  status: newest
-  summary: utility for encoding and decoding QR code
-  licenses:
-    - Apache License 2.0
-    - Creative Commons Attribution 4.0 International
-    - MIT License
