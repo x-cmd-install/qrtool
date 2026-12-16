@@ -48,12 +48,12 @@ Total: **9,012** lines of code across **39** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 48 | 0 | 0 | 1 | 45 |
-| last60d | 2026-10-16 | 0 | 64 | 0 | 0 | 1 | 66 |
-| 90d | 2026-09-16 | 0 | 85 | 0 | 0 | 1 | 84 |
-| last180d | 2026-06-18 | 0 | 111 | 0 | 0 | 1 | 121 |
-| 360d | 2025-12-20 | 1 | 207 | 0 | 1 | 1 | 217 |
-| last720d | 2024-12-25 | 7 | 414 | 0 | 8 | 2 | 519 |
+| 30d | 2026-11-16 | 0 | 48 | 0 | 0 | 1 | 45 |
+| last60d | 2026-10-17 | 0 | 64 | 0 | 0 | 1 | 66 |
+| 90d | 2026-09-17 | 0 | 82 | 0 | 0 | 1 | 84 |
+| last180d | 2026-06-19 | 0 | 111 | 0 | 0 | 1 | 121 |
+| 360d | 2025-12-21 | 0 | 207 | 0 | 1 | 1 | 217 |
+| last720d | 2024-12-26 | 7 | 414 | 0 | 8 | 2 | 519 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for qrtool lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:38:01Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:31:42Z._
