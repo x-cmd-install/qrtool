@@ -33,27 +33,27 @@ Total: **9,013** lines of code across **39** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.13.2` (2025-12-20)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-25
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 301 · **Forks**: 13 · **Open issues**: 16 · **Contributors**: 5
+- **Stars**: 302 · **Forks**: 13 · **Open issues**: 16 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 914 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 2 · **Commits**: 1429
+- **Releases**: 60 · **Merged PRs**: 915 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 2 · **Commits**: 1430
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 54 | 0 | 0 | 1 | 47 |
-| last60d | 2026-10-26 | 0 | 73 | 0 | 0 | 1 | 75 |
-| 90d | 2026-09-26 | 0 | 89 | 0 | 0 | 1 | 91 |
-| last180d | 2026-06-28 | 0 | 123 | 0 | 0 | 1 | 133 |
-| 360d | 2025-12-30 | 0 | 217 | 0 | 1 | 1 | 228 |
-| last720d | 2025-01-04 | 7 | 424 | 0 | 8 | 2 | 527 |
+| 30d | 2026-11-26 | 0 | 44 | 0 | 0 | 1 | 48 |
+| last60d | 2026-10-27 | 0 | 74 | 0 | 0 | 1 | 76 |
+| 90d | 2026-09-27 | 0 | 90 | 0 | 0 | 1 | 92 |
+| last180d | 2026-06-29 | 0 | 124 | 0 | 0 | 1 | 134 |
+| 360d | 2025-12-31 | 0 | 218 | 0 | 1 | 1 | 229 |
+| last720d | 2025-01-05 | 7 | 425 | 0 | 8 | 2 | 527 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for qrtool lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:49:35Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:44:35Z._
