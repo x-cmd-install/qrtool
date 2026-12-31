@@ -48,12 +48,12 @@ Total: **9,013** lines of code across **39** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 27 | 0 | 0 | 0 | 26 |
-| last60d | 2026-10-31 | 0 | 71 | 0 | 0 | 1 | 73 |
-| 90d | 2026-10-01 | 0 | 88 | 0 | 0 | 1 | 89 |
-| last180d | 2026-07-03 | 0 | 125 | 0 | 0 | 1 | 135 |
-| 360d | 2026-01-04 | 0 | 219 | 0 | 1 | 1 | 230 |
-| last720d | 2025-01-09 | 7 | 420 | 0 | 8 | 2 | 524 |
+| 30d | 2026-12-01 | 0 | 27 | 0 | 0 | 0 | 26 |
+| last60d | 2026-11-01 | 0 | 71 | 0 | 0 | 1 | 73 |
+| 90d | 2026-10-02 | 0 | 87 | 0 | 0 | 1 | 89 |
+| last180d | 2026-07-04 | 0 | 125 | 0 | 0 | 1 | 135 |
+| 360d | 2026-01-05 | 0 | 217 | 0 | 1 | 1 | 230 |
+| last720d | 2025-01-10 | 6 | 420 | 0 | 8 | 2 | 522 |
 
 ## Release assets
 
@@ -78,17 +78,6 @@ Total: **9,013** lines of code across **39** files in the top 5 languages.
 | [qrtool-v0.13.2-x86_64-unknown-linux-musl.tar.zst](https://github.com/sorairolake/qrtool/releases/download/v0.13.2/qrtool-v0.13.2-x86_64-unknown-linux-musl.tar.zst) | 1.6 MiB | `native/linux/x64/musl` |
 | [sha256sums.txt](https://github.com/sorairolake/qrtool/releases/download/v0.13.2/sha256sums.txt) | 1.7 KiB | `other` |
 
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/qrtool). **14** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.13.2` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.13.2` | ✅ latest |
-| openSUSE Tumbleweed | `0.13.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for qrtool lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `qrtool` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -98,4 +87,4 @@ Install metadata for qrtool lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:08:09Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:04:58Z._
