@@ -14,12 +14,12 @@ x install qrtool
 
 ## Code insight
 
-Total: **9,013** lines of code across **39** files in the top 5 languages.
+Total: **9,046** lines of code across **39** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 5,468 | 52 | 386 | 13 |
-| Json | 2,063 | 0 | 0 | 2 |
+| Json | 2,096 | 0 | 0 | 2 |
 | AsciiDoc | 1,212 | 58 | 671 | 18 |
 | Toml | 112 | 9 | 13 | 3 |
 | Yaml | 95 | 9 | 14 | 3 |
@@ -33,7 +33,7 @@ Total: **9,013** lines of code across **39** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.13.2` (2025-12-20)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-31
 - **Assets in release**: 18
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **9,013** lines of code across **39** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 916 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 2 · **Commits**: 1431
+- **Releases**: 60 · **Merged PRs**: 924 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 2 · **Commits**: 1439
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 27 | 0 | 0 | 0 | 26 |
-| last60d | 2026-11-01 | 0 | 71 | 0 | 0 | 1 | 73 |
-| 90d | 2026-10-02 | 0 | 87 | 0 | 0 | 1 | 89 |
-| last180d | 2026-07-04 | 0 | 125 | 0 | 0 | 1 | 135 |
-| 360d | 2026-01-05 | 0 | 217 | 0 | 1 | 1 | 230 |
-| last720d | 2025-01-10 | 6 | 420 | 0 | 8 | 2 | 522 |
+| 30d | 2026-12-02 | 0 | 33 | 0 | 0 | 0 | 34 |
+| last60d | 2026-11-02 | 0 | 79 | 0 | 0 | 1 | 81 |
+| 90d | 2026-10-03 | 0 | 95 | 0 | 0 | 1 | 97 |
+| last180d | 2026-07-05 | 0 | 133 | 0 | 0 | 1 | 143 |
+| 360d | 2026-01-06 | 0 | 225 | 0 | 1 | 1 | 238 |
+| last720d | 2025-01-11 | 6 | 428 | 0 | 8 | 2 | 530 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for qrtool lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:04:58Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:39:31Z._
