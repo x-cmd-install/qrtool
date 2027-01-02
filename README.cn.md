@@ -33,7 +33,7 @@ x install qrtool
 ## 发布
 
 - **最新版本**: `v0.13.2` (2025-12-20)
-- **最近提交**: 2026-12-31
+- **最近提交**: 2027-01-02
 - **Release 含资产**: 18 个
 
 ## 流行度
@@ -42,18 +42,18 @@ x install qrtool
 
 ## 累计统计
 
-- **发布数**: 60 · **已合并 PR**: 924 · **开放 PR**: 0 · **已关闭 issue**: 14 · **开放 issue**: 2 · **提交数**: 1439
+- **发布数**: 60 · **已合并 PR**: 925 · **开放 PR**: 0 · **已关闭 issue**: 14 · **开放 issue**: 2 · **提交数**: 1440
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 33 | 0 | 0 | 0 | 34 |
-| last60d | 2026-11-02 | 0 | 79 | 0 | 0 | 1 | 81 |
-| 90d | 2026-10-03 | 0 | 95 | 0 | 0 | 1 | 97 |
-| last180d | 2026-07-05 | 0 | 133 | 0 | 0 | 1 | 143 |
-| 360d | 2026-01-06 | 0 | 225 | 0 | 1 | 1 | 238 |
-| last720d | 2025-01-11 | 6 | 428 | 0 | 8 | 2 | 530 |
+| 30d | 2026-12-03 | 0 | 34 | 0 | 0 | 0 | 35 |
+| last60d | 2026-11-03 | 0 | 80 | 0 | 0 | 1 | 82 |
+| 90d | 2026-10-04 | 0 | 96 | 0 | 0 | 1 | 98 |
+| last180d | 2026-07-06 | 0 | 134 | 0 | 0 | 1 | 144 |
+| 360d | 2026-01-07 | 0 | 226 | 0 | 1 | 1 | 239 |
+| last720d | 2025-01-12 | 6 | 429 | 0 | 8 | 2 | 531 |
 
 ## Release 资产
 
@@ -78,6 +78,17 @@ x install qrtool
 | [qrtool-v0.13.2-x86_64-unknown-linux-musl.tar.zst](https://github.com/sorairolake/qrtool/releases/download/v0.13.2/qrtool-v0.13.2-x86_64-unknown-linux-musl.tar.zst) | 1.6 MiB | `native/linux/x64/musl` |
 | [sha256sums.txt](https://github.com/sorairolake/qrtool/releases/download/v0.13.2/sha256sums.txt) | 1.7 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/qrtool) 上共有 **19** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.13.2` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `0.13.2` | ✅ latest |
+| openSUSE Tumbleweed | `0.13.2` | ✅ latest |
+
 ## 改进这些数据
 
 qrtool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `qrtool` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +98,4 @@ qrtool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T06:39:32Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T05:58:36Z._

@@ -33,7 +33,7 @@ Total: **9,046** lines of code across **39** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.13.2` (2025-12-20)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-02
 - **Assets in release**: 18
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **9,046** lines of code across **39** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 924 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 2 · **Commits**: 1439
+- **Releases**: 60 · **Merged PRs**: 925 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 2 · **Commits**: 1440
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 33 | 0 | 0 | 0 | 34 |
-| last60d | 2026-11-02 | 0 | 79 | 0 | 0 | 1 | 81 |
-| 90d | 2026-10-03 | 0 | 95 | 0 | 0 | 1 | 97 |
-| last180d | 2026-07-05 | 0 | 133 | 0 | 0 | 1 | 143 |
-| 360d | 2026-01-06 | 0 | 225 | 0 | 1 | 1 | 238 |
-| last720d | 2025-01-11 | 6 | 428 | 0 | 8 | 2 | 530 |
+| 30d | 2026-12-03 | 0 | 34 | 0 | 0 | 0 | 35 |
+| last60d | 2026-11-03 | 0 | 80 | 0 | 0 | 1 | 82 |
+| 90d | 2026-10-04 | 0 | 96 | 0 | 0 | 1 | 98 |
+| last180d | 2026-07-06 | 0 | 134 | 0 | 0 | 1 | 144 |
+| 360d | 2026-01-07 | 0 | 226 | 0 | 1 | 1 | 239 |
+| last720d | 2025-01-12 | 6 | 429 | 0 | 8 | 2 | 531 |
 
 ## Release assets
 
@@ -78,6 +78,17 @@ Total: **9,046** lines of code across **39** files in the top 5 languages.
 | [qrtool-v0.13.2-x86_64-unknown-linux-musl.tar.zst](https://github.com/sorairolake/qrtool/releases/download/v0.13.2/qrtool-v0.13.2-x86_64-unknown-linux-musl.tar.zst) | 1.6 MiB | `native/linux/x64/musl` |
 | [sha256sums.txt](https://github.com/sorairolake/qrtool/releases/download/v0.13.2/sha256sums.txt) | 1.7 KiB | `other` |
 
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/qrtool). **14** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.13.2` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `0.13.2` | ✅ latest |
+| openSUSE Tumbleweed | `0.13.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for qrtool lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `qrtool` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +98,4 @@ Install metadata for qrtool lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:39:31Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:58:35Z._
